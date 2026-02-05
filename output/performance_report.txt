@@ -1,0 +1,15 @@
+======================================================================
+JPEG COMPRESSION - PERFORMANCE REPORT
+======================================================================
+Input Image: input\cc.png
+Quality Factor: 80
+Encoding Time: 0.33 seconds
+Decoding Time: 0.11 seconds
+Total Time: 0.44 seconds
+Original Image Size:      197.55 KB
+Compressed Image Size:    1.00 B
+Compression Ratio:        202289.00:1
+Space Saving:             100.00%
+MSE:                      4.4203
+PSNR:                     41.68 dB
+======================================================================
